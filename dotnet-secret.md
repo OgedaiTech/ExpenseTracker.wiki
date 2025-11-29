@@ -1,0 +1,1 @@
+dotnet user-secrets set AdminUser:Password 123456
