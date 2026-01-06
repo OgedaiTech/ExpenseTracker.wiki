@@ -8,4 +8,5 @@
 > It doesn't actually do authentication - just prevents errors with [Authorize] attributes
 ## What you're NOT using:
 > ❌ **Cookies** - Removed completely (we removed the AddCookie authentication)
+
 > ❌ **Sessions** - Not being used
