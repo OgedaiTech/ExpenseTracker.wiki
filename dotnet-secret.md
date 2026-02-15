@@ -1,1 +1,1 @@
-dotnet user-secrets set AdminUser:Password 123456
+dotnet user-secrets set AdminUser:Password 123456 in WebAPI project
